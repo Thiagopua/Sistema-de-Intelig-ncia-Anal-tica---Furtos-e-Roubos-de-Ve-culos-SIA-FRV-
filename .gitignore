@@ -1,0 +1,41 @@
+# ==============================================================================
+# PROTEÇÃO DE DADOS SIGILOSOS E BASES REAIS DA POLÍCIA CIVIL
+# ==============================================================================
+# IMPORTANTE: Nunca envie bases de dados reais contendo BOs, dados pessoais ou
+# informações sigilosas de segurança pública para o GitHub ou qualquer nuvem pública!
+# ==============================================================================
+
+# Bases de Ocorrências Reais e Painéis Pesados gerados
+MAPA DE OCORRÊNCIAS*.xlsx
+MAPA_DE_OCORRENCIAS*.xlsx
+INTELIGENCIA_CVP*.xlsx
+TABELA_LIMPA*.xlsx
+painel_*.html
+*.pdf
+_write_test.txt
+
+# ==============================================================================
+# AMBIENTES PYTHON E CACHE
+# ==============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+.env
+
+# ==============================================================================
+# ARQUIVOS DE SISTEMA OPERACIONAL E IDE
+# ==============================================================================
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
